@@ -1,0 +1,108 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.6",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2025 07:33:45 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2025 07:33:45 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2025 07:33:45 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2025 07:33:45 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2025 07:33:45 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2025 07:33:45 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2025 07:33:45 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "ResourceServer.Application": {
+      "path": "src/ResourceServer.Application/ResourceServer.Application.abppkg",
+      "folder": "src"
+    },
+    "ResourceServer.Application.Tests": {
+      "path": "test/ResourceServer.Application.Tests/ResourceServer.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "ResourceServer.Domain.Shared": {
+      "path": "src/ResourceServer.Domain.Shared/ResourceServer.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "ResourceServer.Application.Contracts": {
+      "path": "src/ResourceServer.Application.Contracts/ResourceServer.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "ResourceServer.HttpApi": {
+      "path": "src/ResourceServer.HttpApi/ResourceServer.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "ResourceServer.HttpApi.Client": {
+      "path": "src/ResourceServer.HttpApi.Client/ResourceServer.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "ResourceServer.EntityFrameworkCore.Tests": {
+      "path": "test/ResourceServer.EntityFrameworkCore.Tests/ResourceServer.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "ResourceServer.EntityFrameworkCore": {
+      "path": "src/ResourceServer.EntityFrameworkCore/ResourceServer.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "ResourceServer.TestBase": {
+      "path": "test/ResourceServer.TestBase/ResourceServer.TestBase.abppkg",
+      "folder": "test"
+    },
+    "ResourceServer.Domain.Tests": {
+      "path": "test/ResourceServer.Domain.Tests/ResourceServer.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "ResourceServer.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/ResourceServer.HttpApi.Client.ConsoleTestApp/ResourceServer.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "ResourceServer.DbMigrator": {
+      "path": "src/ResourceServer.DbMigrator/ResourceServer.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "ResourceServer.HttpApi.Host": {
+      "path": "src/ResourceServer.HttpApi.Host/ResourceServer.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "ResourceServer.Domain": {
+      "path": "src/ResourceServer.Domain/ResourceServer.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

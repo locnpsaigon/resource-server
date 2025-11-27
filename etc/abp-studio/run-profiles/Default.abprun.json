@@ -1,0 +1,32 @@
+﻿{
+  "applications": {
+    "ResourceServer.HttpApi.Host": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:5001",
+      "path": "../../../src/ResourceServer.HttpApi.Host/ResourceServer.HttpApi.Host.csproj",
+      "kubernetesService": ".*-httpapihost$",
+      "healthCheckEndpoint": "/health-status",
+      "healthUiEndpoint": "/health-ui",
+      "execution": {
+        "order": 4
+      }
+    }
+  },
+  "containers": {
+    "serviceName": "ResourceServer-Containers",
+  },
+  "tasks": {
+    "Initialize Solution": {
+      "type": "cli",
+      "runOnSolutionOpen": true,
+      "startCommand": "etc/scripts/initialize-solution.ps1",
+      "workingDirectory": "../../../"
+    },
+    "Migrate Database": {
+      "type": "cli",
+      "runOnSolutionOpen": false,
+      "startCommand": "etc/scripts/migrate-database.ps1",
+      "workingDirectory": "../../../"
+    }
+  }
+}
